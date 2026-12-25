@@ -3,7 +3,7 @@ title: "A Minimal Book"
 subtitle: "Created with Quarto and Typst min-book"
 author: "Jane Doe"
 date: "2026-12-25"
-lang: en
+lang: id
 format:
   quarto-min-book-typst: default
 min-book:
@@ -18,7 +18,12 @@ min-book:
 ---
 ```{=typst}
 #heading("Pengantar", level: 2, numbering: none)
+kata pengantar bisa diisi di sini. 
+
+#align(right)[Armein Z. R. Langi]
+
 ```
+
 
 # The Beginning
 
