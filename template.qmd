@@ -9,12 +9,16 @@ format:
 min-book:
   theme: stylish
   two-sided: true
+  catalog: "assets/catalog.yaml"
   dedication: |
     For curious readers everywhere.
   epigraph:
     text: "Simplicity is about subtracting the obvious and adding the meaningful."
     attribution: "John Maeda"
 ---
+```{=typst}
+#heading("Pengantar", level: 2, numbering: none)
+```
 
 # The Beginning
 

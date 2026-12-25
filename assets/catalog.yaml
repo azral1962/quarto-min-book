@@ -1,0 +1,25 @@
+id: AS848
+place: Bandung 
+publisher: GKI Pasteur Bandung
+isbn: 978-85-402-0716-5
+subjects: ["Literatur, Kristen (m"]
+access: ["Título", "Série"]
+udc: 869.0(81)
+before: |
+  #set align(center)
+  
+  * Editor:*\
+  Maycon F. Melo
+  
+  * Judul:*\
+  _Minimal Books_ (min-book)
+  
+  * untuk:*\
+  Projeto Gutenberg\
+  Archive.org
+  
+  _Realitas.._
+  
+  untuk mengenang \
+  william Langi\
+  (1929-2011)
