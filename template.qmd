@@ -1,0 +1,52 @@
+---
+title: "A Minimal Book"
+subtitle: "Created with Quarto and Typst min-book"
+author: "Jane Doe"
+date: "2026-12-25"
+lang: en
+format:
+  quarto-min-book-typst: default
+min-book:
+  theme: stylish
+  two-sided: true
+  dedication: |
+    For curious readers everywhere.
+  epigraph:
+    text: "Simplicity is about subtracting the obvious and adding the meaningful."
+    attribution: "John Maeda"
+---
+
+# The Beginning
+
+## First Chapter
+
+This example document demonstrates the `quarto-min-book` extension, which wraps
+the Typst [`min-book`](https://typst.app/universe/package/min-book) package
+(`@preview/min-book:1.5.1`). It uses standard Markdown headings so level-1
+headings become **parts** and level-2 headings become **chapters**.
+
+### A Subsection
+
+You can write normal prose, include formatted quotations, and add endnotes
+directly inline.[This is an endnote placed at the end of the section.]{.endnote}
+
+> Good typography invites the reader into the text and gets out of the way.
+
+---
+
+A Markdown horizontal rule (`---`) renders using the active `min-book` theme's
+divider.
+
+## Second Chapter
+
+In a multi-chapter Quarto Book project (`project: type: book`), the extension
+automatically detects whether parts are used, shifts chapter heading levels
+when parts are present, and converts appendices to `min-book`'s appendices
+ambient.
+
+::: {.appendices}
+# Technical Notes
+
+Additional material inside an `.appendices` div is automatically formatted by
+`min-book`'s `appendices` command.
+:::

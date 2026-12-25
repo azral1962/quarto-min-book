@@ -1,0 +1,6 @@
+.quarto/
+*_files/
+_book/
+*.pdf
+*.typ
+!_extensions/**/*.typ
